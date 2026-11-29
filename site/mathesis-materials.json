@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "oeis-a378258-hanna-mod-six",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/oeis-a378258-hanna-mod-six",
-  "site_url": "https://papers.trureturing.org/oeis-a378258-hanna-mod-six/",
   "doi": "10.5281/zenodo.23965149",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/oeis-a378258-hanna-mod-six",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/oeis-a378258-hanna-mod-six/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "oeis-a378258-hanna-mod-six"
 }
